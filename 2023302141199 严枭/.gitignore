@@ -1,0 +1,29 @@
+# Build outputs and temp files
+**/Obj/
+**/DebugConfig/
+**/Listings/
+**/Objects/
+**/RTE/
+
+# Keil/MDK user settings
+**/*.uvoptx
+**/*.uvguix
+
+# Toolchain outputs
+**/*.o
+**/*.obj
+**/*.axf
+**/*.elf
+**/*.hex
+**/*.bin
+**/*.map
+**/*.lst
+**/*.d
+**/*.crf
+**/*.lnp
+**/*.plg
+
+# Editor/backup temp files
+**/*.bak
+**/*.tmp
+**/*~
